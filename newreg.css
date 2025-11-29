@@ -1,0 +1,141 @@
+.reg-form{
+   position: relative;
+   width: 100%;
+   font-size: 20px;
+   
+}
+ .reg-form img{
+     width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+
+
+
+.overlay {
+  position: absolute;       /* place on top of image */
+  width: 90%;
+  height: 79%;
+  margin-left: 5%;
+  margin-top: 7%;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.5);  /* transparent black */
+  color:white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ border: 2px solid rgba(189, 189, 190, 0.792);
+ box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.5);
+
+}
+
+.overlay h1{
+    text-align: center;
+  color: white; 
+  padding: 5px;
+
+}
+
+
+
+/*Login and Sign up button */
+
+.overlay button{
+    width: 100px;
+    height: 40px;
+    margin-left: 100px;
+    border-radius: 10px;
+    margin-top: 22px;
+    border: none;
+    cursor: pointer;
+    background-color: rgba(4, 7, 90, 0.807);
+    color: white;
+    font-size: 20px;
+     border: 2px solid rgba(189, 189, 190, 0.792);
+
+}
+.overlay button:{
+    text-align: center;
+}
+.overlay button:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+
+/* HOME button*/
+.btn1{
+  width: 90px;
+  height: 50px;
+  /* use top/left for predictable positioning inside .container */
+  position: absolute;
+  top: 20px;
+  left: 530px;
+  z-index: 5; /* keep button above the image */
+  border-radius: 8px;
+  font-size: 20px;
+  background-color:rgba(4, 7, 90, 0.807); 
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  text-underline-offset: 9px;
+  color: white;
+  cursor: pointer;
+  
+  transform: scale(1,1);
+}
+
+.btn1:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+/* About us button*/
+
+.btn2{
+  width: 120px;
+  height: 50px;
+  position: absolute;
+  top: 20px;
+  left: 670px;
+  z-index: 5;
+  border-radius: 8px;
+  font-size: 20px;
+  background-color:rgba(4, 7, 90, 0.807); 
+  color: white;
+  cursor: pointer;
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  
+  text-underline-offset: 9px;
+  transform: scale(1,1);
+}
+
+.btn2:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+
+
+
+/*Contact us */
+.btn4{
+  width: 140px;
+  height: 50px;
+  /* use top/left for predictable positioning inside .container */
+  position: absolute;
+  top: 20px;
+  left: 840px;
+  z-index: 5; /* keep button above the image */
+  border-radius: 8px;
+  font-size: 20px;
+  background-color: rgba(4, 7, 90, 0.807);
+  color: white;
+  cursor: pointer;
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  text-underline-offset: 9px;
+  transform: scale(1,1);
+}
+.btn4:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}

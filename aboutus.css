@@ -1,0 +1,203 @@
+/*
+
+.About_The_Project img{
+    width: 100%;
+    height: 300px;
+    z-index: 1;
+}
+.overlay {
+  position: absolute;
+  top: 8px;
+  left: 5px;
+  width: 1527px;
+  height: 44%;
+  background-color: rgba(4, 7, 90, 0.703); 
+  display: flex;
+  z-index: 1;
+ 
+ }
+ p{
+    color: white;
+    font-size: 40px;
+    margin: 30px ;
+    align-items: center;
+    
+ }
+
+ h4{
+  padding: 190px;
+  color: white;
+  font-size: 20px;
+  margin-left: 30px;
+ }
+*/
+
+.About_The_Project{
+     position: relative;
+    height: 300px; /* your image height */
+    background: url("./about.jpg") no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Vertical center */
+    align-items: center;       /* Horizontal center */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    max-width: 100%;
+
+}
+.overlay {
+  position: absolute;
+  width: 1527px;
+  height: 100%;
+  background-color: rgba(4, 7, 90, 0.703); 
+  display: flex;
+ 
+ }
+
+.about-section h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.about-section p {
+    font-size: 22px;
+    margin-top: 15px;
+}
+
+
+/* HOME button*/
+.btn1{
+  width: 90px;
+  height: 50px;
+  /* use top/left for predictable positioning inside .container */
+  position: absolute;
+  top: 20px;
+  left: 500px;
+  z-index: 5; /* keep button above the image */
+  border-radius: 8px;
+  font-size: 20px;
+  background-color:rgba(4, 7, 90, 0.807); 
+  
+  text-underline-offset: 9px;
+  color: white;
+  cursor: pointer;
+  border: none;
+  transform: scale(1,1);
+  border: 2px solid rgba(189, 189, 190, 0.792);
+}
+
+.btn1:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+
+/* About us button*/
+
+.btn2{
+  width: 120px;
+  height: 50px;
+  position: absolute;
+  top: 20px;
+  /* offset from .btn1 so they don't overlap */
+  left: 630px;
+  z-index: 5;
+  border-radius: 8px;
+  font-size: 20px;
+  background-color:rgba(4, 7, 90, 0.807); 
+  color: white;
+  cursor: pointer;
+  border: none;
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  text-underline-offset: 9px;
+  transform: scale(1,1);
+}
+
+.btn2:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+
+
+/* Login*/
+.btn3{
+  width: 90px;
+  height: 50px;
+  /* use top/left for predictable positioning inside .container */
+  position: absolute;
+  top: 20px;
+  left: 790px;
+  z-index: 5; /* keep button above the image */
+  border-radius: 8px;
+  font-size: 20px;
+  background-color: rgba(4, 7, 90, 0.807); 
+    color: white;
+  cursor: pointer;
+  border: none;
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  text-underline-offset: 9px;
+  transform: scale(1,1);
+}
+.btn3:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+
+
+/*Contact us */
+.btn4{
+  width: 140px;
+  height: 50px;
+  /* use top/left for predictable positioning inside .container */
+  position: absolute;
+  top: 20px;
+  left: 920px;
+  z-index: 5; /* keep button above the image */
+  border-radius: 8px;
+  font-size: 20px;
+  background-color: rgba(4, 7, 90, 0.807);
+  color: white;
+  cursor: pointer;
+  border: none;
+  border: 2px solid rgba(189, 189, 190, 0.792);
+  text-underline-offset: 9px;
+  transform: scale(1,1);
+}
+.btn4:hover{
+    transform: scale(1.2,1.2);
+    transition: 0.3s;
+}
+
+.vm{
+
+  
+   display: flex;
+    align-items: center;
+    background-color:white;
+    padding: 40px;
+  
+
+
+}
+
+.vm img{
+
+    width: 450px;
+    border-radius: 10px;
+    border: solid black 1px;
+ 
+}
+
+.vm p {
+
+     margin-left: 50px; /* Moves the text to the right side */
+    color: rgb(8, 1, 1);
+    font-size: 22px;
+    max-width: 600px;
+
+  
+
+}
